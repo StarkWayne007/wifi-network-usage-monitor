@@ -84,7 +84,7 @@ http://127.0.0.1:5000
 ## Authors
 
 Project Team Members
-Ankit Kumar Ranjan
-Jinesh Mithul Mehta
-Kavya Anil Kenia
-Rishikesh Sahu
+* Ankit Kumar Ranjan
+* Jinesh Mithul Mehta
+* Kavya Anil Kenia
+* Rishikesh Sahu

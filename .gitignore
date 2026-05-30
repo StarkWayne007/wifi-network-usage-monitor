@@ -1,0 +1,43 @@
+# Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+
+# Virtual Environment
+
+venv/
+
+# Database Files
+
+*.db
+*.sqlite3
+
+# Generated Reports
+
+reports/csv/*
+reports/pdf/*
+
+# Packet Captures
+
+*.pcap
+*.pcapng
+
+# Temporary Files
+
+*.log
+tmp/
+temp/
+
+# IDE Files
+
+.vscode/
+.idea/
+
+# ngrok
+
+.ngrok/
+
+# OS Files
+
+.DS_Store

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WiFi Network Monitoring Dashboard</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        table { border-collapse: collapse; width: 100%; margin-bottom: 40px; }
+        th, td { border: 1px solid #ddd; padding: 8px; }
+        th { background-color: #f4f4f4; }
+        h2 { margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<h1>WiFi Network Usage & Behaviour Monitoring</h1>
+
+<h2>Traffic Usage</h2>
+<table>
+    <tr>
+        <th>IP Address</th>
+        <th>Bytes Sent</th>
+        <th>Bytes Received</th>
+        <th>Packets</th>
+    </tr>
+    {% for row in traffic %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+        <td>{{ row[3] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h2>Top Domains Accessed</h2>
+<table>
+    <tr>
+        <th>Domain</th>
+        <th>Hits</th>
+    </tr>
+    {% for d in domains %}
+    <tr>
+        <td>{{ d[0] }}</td>
+        <td>{{ d[1] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h2>Reports</h2>
+<ul>
+    <li>CSV & PDF files available in reports directory</li>
+</ul>
+
+</body>
+</html>

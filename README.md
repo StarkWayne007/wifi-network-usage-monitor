@@ -86,5 +86,5 @@ http://127.0.0.1:5000
 Project Team Members
 * Ankit Kumar Ranjan
 * Jinesh Mithul Mehta
-* Kavya Anil Kenia
+* Kavya Kenia (Cyber Security)
 * Rishikesh Sahu

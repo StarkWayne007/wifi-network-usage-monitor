@@ -83,7 +83,7 @@ http://127.0.0.1:5000
 
 ## Authors
 
-Project Team Members
+Project Team Members:
 * Ankit Kumar Ranjan
 * Jinesh Mithul Mehta
 * Kavya Kenia (Cyber Security)
